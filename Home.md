@@ -4,8 +4,8 @@ just download the file sorter from the
 [Official File Sorter Drive](https://drive.google.com/open?id=1IR7bp2fISlNd9GjmlVdzxF6KdhEvfUVE)
 
 # Usage
-To use it just copy the downloaded files and paste it to the directory you want to sort
-then launch "File Sorter x.x" you can also launch main.exe if you do not want any gui.
+To use it just copy the downloaded .exe files and paste it to the directory you want to sort then launch "File Sorter x.x". You can also launch main.exe if you do not want any gui.
+
 
 # Copyright 
 Copyright 2020-2021 JGabTolentino
