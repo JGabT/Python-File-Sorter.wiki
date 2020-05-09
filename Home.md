@@ -2,10 +2,13 @@ Welcome to the File Sorter wiki!
 # Install
 just download the file sorter from the
 [Official File Sorter Drive](https://drive.google.com/open?id=1IR7bp2fISlNd9GjmlVdzxF6KdhEvfUVE)
-
+# Modules
+In 2017 i used a third-party module to run this program but now i used the system modules to sort the files and create folders it became 30% faster than the 2017 version.
 # Usage
 To use it just copy the downloaded .exe files and paste it to the directory you want to sort then launch "File Sorter x.x". You can also launch main.exe if you do not want any gui.
-
+# About This Project
+This Project was created in 2017 and updated recently in 2020 it now has a gui and a much more faster sorting module.
+This Project is MIT Licensed. 
 
 # Copyright 
 Copyright 2020-2021 JGabTolentino
